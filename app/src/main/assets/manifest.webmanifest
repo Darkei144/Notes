@@ -1,0 +1,9 @@
+{
+  "name": "Minebook",
+  "short_name": "Minebook",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#21170f",
+  "theme_color": "#382313",
+  "lang": "pt-BR"
+}
